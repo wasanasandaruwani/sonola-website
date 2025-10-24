@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="32" viewBox="0 0 120 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10 16C10 12.134 13.134 9 17 9H25C28.866 9 32 12.134 32 16C32 19.866 28.866 23 25 23H17C13.134 23 10 19.866 10 16Z" fill="#2563EB"/>
+  <path d="M35 16C35 12.134 38.134 9 42 9H50C53.866 9 57 12.134 57 16C57 19.866 53.866 23 50 23H42C38.134 23 35 19.866 35 16Z" fill="#3B82F6"/>
+  <path d="M60 16C60 12.134 63.134 9 67 9H75C78.866 9 82 12.134 82 16C82 19.866 78.866 23 75 23H67C63.134 23 60 19.866 60 16Z" fill="#60A5FA"/>
+  <text x="90" y="20" font-family="Arial" font-size="16" font-weight="bold" fill="#1E3A8A">LA</text>
+</svg>
